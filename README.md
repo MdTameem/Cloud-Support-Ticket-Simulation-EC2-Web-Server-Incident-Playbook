@@ -1,0 +1,2 @@
+# Cloud-Support-Ticket-Simulation-EC2-Web-Server-Incident-Playbook
+Deployed an Amazon Linux (t3.micro) EC2 web server and simulated three real-world incidents (Website Down / Service Outage, Disk Full, High CPU). Diagnosed using systemd, logs, and CloudWatch; applied fixes (service restart, log rotation, EBS resize, process kill); configured CloudWatch alarms + SNS; and documented remediation playbooks.
